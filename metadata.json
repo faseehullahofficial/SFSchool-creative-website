@@ -1,0 +1,6 @@
+{
+  "name": "School Management System",
+  "description": "A comprehensive full-stack School Management System with a modern responsive frontend, dark mode, public portal, and a protected admin dashboard to manage courses, teachers, gallery, events, notices, contact messages, and admission requests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
